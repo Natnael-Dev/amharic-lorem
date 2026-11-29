@@ -1,5 +1,5 @@
 import { execSync, spawnSync } from 'node:child_process';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -26,7 +26,8 @@ try {
   check('cli runs from installed package', run.status === 0 && run.stdout.trim().length > 0, `exit ${run.status}`);
 
   const version = execSync('npx --no-install amharic-lorem --version', { cwd: work, encoding: 'utf8', shell: true });
-  check('bin link resolves', version.trim() === '1.0.0', version.trim());
+  const expected = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version;
+  check('bin link resolves', version.trim() === expected, version.trim());
 
   writeFileSync(
     join(work, 'api-check.mjs'),
