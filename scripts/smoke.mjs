@@ -13,9 +13,11 @@ function check(label, ok, detail = '') {
 }
 
 try {
-  const [{ filename }] = JSON.parse(
+  const packed = JSON.parse(
     execSync(`npm pack --json --pack-destination "${work}"`, { encoding: 'utf8', shell: true }),
   );
+  // npm 11 prints an array of packs; npm 12 prints an object keyed by package name.
+  const [{ filename }] = Array.isArray(packed) ? packed : Object.values(packed);
   writeFileSync(join(work, 'package.json'), JSON.stringify({ name: 'smoke', private: true, type: 'module' }));
   execSync(`npm install --no-audit --no-fund "${join(work, filename)}"`, { cwd: work, shell: true, stdio: 'ignore' });
 

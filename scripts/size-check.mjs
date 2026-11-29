@@ -4,7 +4,9 @@ const LIMIT = Number(process.env.AMHARIC_LOREM_SIZE_LIMIT ?? 50 * 1024);
 const ALLOWED = [/^dist\//, /^README\.md$/, /^LICENSE$/, /^NOTICE$/, /^CHANGELOG\.md$/, /^package\.json$/];
 
 const raw = execSync('npm pack --dry-run --json', { encoding: 'utf8', shell: true });
-const [pack] = JSON.parse(raw);
+// npm 11 prints an array of packs; npm 12 prints an object keyed by package name.
+const parsed = JSON.parse(raw);
+const [pack] = Array.isArray(parsed) ? parsed : Object.values(parsed);
 
 const problems = [];
 if (pack.size > LIMIT) {
