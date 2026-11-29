@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.test-build/
+*.tgz
+
+# internal working documents (not part of the repository)
+docs/
+task.md
+amharic-lorem-full-detail.md
