@@ -1,0 +1,11 @@
+[
+  { "file": "paragraphs-seed1.txt", "args": ["--paragraphs", "2", "--seed", "1"] },
+  { "file": "paragraphs-seed42.txt", "args": ["--paragraphs", "2", "--seed", "42"] },
+  { "file": "sentences-seed1.txt", "args": ["--sentences", "3", "--seed", "1"] },
+  { "file": "sentences-seed42.txt", "args": ["--sentences", "3", "--seed", "42"] },
+  { "file": "words-seed1.txt", "args": ["--words", "6", "--seed", "1"] },
+  { "file": "words-seed42.txt", "args": ["--words", "6", "--seed", "42"] },
+  { "file": "words-proverbs-seed7.txt", "args": ["--words", "8", "--proverbs", "--seed", "7"] },
+  { "file": "paragraphs-html-seed42.txt", "args": ["--paragraphs", "2", "--html", "--seed", "42"] },
+  { "file": "paragraphs-json-seed42.json", "args": ["--paragraphs", "2", "--json", "--seed", "42"] }
+]
