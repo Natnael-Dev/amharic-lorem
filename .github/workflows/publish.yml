@@ -27,6 +27,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run size
+      - name: Upgrade npm for trusted publishing
+        run: npm install -g npm@latest
       - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
