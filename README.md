@@ -2,6 +2,8 @@
 
 Amharic placeholder text for interfaces: complete, verified sentences and traditional proverbs, from the command line or from code. No dependencies.
 
+An Amharic lorem ipsum generator for designers and developers working in Ethiopic (Ge'ez) script. [Project page](https://natnaeltezazu.pro.et/work/amharic-lorem).
+
 [![npm](https://img.shields.io/npm/v/amharic-lorem)](https://www.npmjs.com/package/amharic-lorem)
 [![CI](https://github.com/Natnael-Dev/amharic-lorem/actions/workflows/ci.yml/badge.svg)](https://github.com/Natnael-Dev/amharic-lorem/actions/workflows/ci.yml)
 ![license](https://img.shields.io/npm/l/amharic-lorem)

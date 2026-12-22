@@ -1,6 +1,6 @@
 {
   "name": "amharic-lorem",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Amharic (አማርኛ) placeholder text from verified sentences and proverbs. CLI and API, seeded output, zero dependencies.",
   "keywords": [
     "amharic",
@@ -12,7 +12,13 @@
     "placeholder-text",
     "text-generator",
     "i18n",
-    "cli"
+    "cli",
+    "lorem",
+    "lorem-ipsum-generator",
+    "amharic-lorem-ipsum",
+    "filler-text",
+    "geez",
+    "ethiopian"
   ],
   "author": "Natnael Tezazu (https://github.com/Natnael-Dev)",
   "license": "MIT",
@@ -48,7 +54,7 @@
     "type": "git",
     "url": "git+https://github.com/Natnael-Dev/amharic-lorem.git"
   },
-  "homepage": "https://github.com/Natnael-Dev/amharic-lorem#readme",
+  "homepage": "https://natnaeltezazu.pro.et/work/amharic-lorem",
   "bugs": {
     "url": "https://github.com/Natnael-Dev/amharic-lorem/issues"
   },
